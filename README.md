@@ -1,1 +1,1 @@
-"# codesys_factory_io_lessons" 
+This repo contains the files and documents for the PLC training using Codesys and Factory IO
